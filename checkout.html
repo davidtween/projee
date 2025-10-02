@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #fff;
+      color: #333;
+      display: flex;
+      justify-content: center;
+    }
+
+    .checkout-container {
+      display: flex;
+      width: 100%;
+      max-width: 1200px;
+      min-height: 100vh;
+    }
+
+    /* Sol Kısım */
+    .checkout-left {
+      flex: 1;
+      padding: 40px;
+    }
+
+    .checkout-left h3 {
+      margin-top: 25px;
+      margin-bottom: 10px;
+      font-weight: normal;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    input[type="checkbox"] {
+    width: auto;
+    margin-right: 8px; /* kutu ile yazı arasına boşluk */
+    vertical-align: middle; /* yazıyla hizala */
+  }
+
+
+    
+
+    .express-checkout {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .express-checkout button {
+      flex: 1;
+      padding: 15px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .shop-btn { background: #6c47ff; color: white; }
+    .paypal-btn { background: #ffc439; }
+
+    .payment-method {
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      padding: 15px;
+      margin-bottom: 15px;
+    }
+
+    .pay-btn {
+      width: 100%;
+      padding: 15px;
+      background: #2ecc71;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    /* Sağ Kısım */
+    .checkout-right {
+      width: 400px;
+      border-left: 1px solid #eee;
+      padding: 40px;
+      background: #fafafa;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Sepet içi scroll */
+    .cart-list {
+      max-height: 300px; /* sabit yükseklik */
+      overflow-y: auto; /* scrollbar */
+      margin-bottom: 20px;
+      padding-right: 5px;
+    }
+
+    .cart-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 15px;
+    }
+
+    .cart-item img {
+      width: 60px;
+      height: 60px;
+      border-radius: 6px;
+      margin-right: 10px;
+    }
+
+    .cart-item span {
+      font-size: 14px;
+    }
+
+    .coupon {
+      display: flex;
+      margin: 20px 0;
+    }
+
+    .coupon input {
+      flex: 1;
+      margin: 0;
+      border-radius: 6px 0 0 6px;
+    }
+
+    .coupon button {
+      padding: 12px 20px;
+      border: none;
+      background: #eee;
+      border-radius: 0 6px 6px 0;
+      cursor: pointer;
+    }
+
+    .summary {
+      font-size: 14px;
+      margin-top: 20px;
+    }
+
+    .summary div {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+
+    .total {
+      font-size: 18px;
+      font-weight: bold;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="checkout-container">
+    <!-- Sol taraf -->
+    <div class="checkout-left">
+      <h2>Checkout</h2>
+      <div class="express-checkout">
+        <button class="shop-btn" onclick="window.location.href='shop_pay.html'">Shop Pay</button>
+        <button class="paypal-btn" onclick="window.location.href='https://www.paypal.com/signin'">PayPal</button>
+      </div>
+      <p>OR</p>
+
+      <h3>Contact</h3>
+      <input type="email" placeholder="Email">
+      <label><input type="checkbox" checked> Email me with news and offers</label>
+
+      
+
+      <h3>Delivery</h3>
+      <select>
+        <option>United States</option>
+        <option>Turkey</option>
+        <option>Germany</option>
+      </select>
+      <input type="text" placeholder="First name (optional)">
+      <input type="text" placeholder="Last name">
+      <input type="text" placeholder="Address">
+      <input type="text" placeholder="Apartment, suite, etc. (optional)">
+      <input type="text" placeholder="City">
+      <input type="text" placeholder="ZIP code">
+      <select>
+        <option>Alabama</option>
+        <option>California</option>
+      </select>
+      <input type="text" placeholder="Phone (optional)">
+
+      <h3>Shipping method</h3>
+      <p>Enter your shipping address to view available shipping methods.</p>
+
+      <h3>Payment</h3>
+      <div class="payment-method">
+        <input type="text" placeholder="Card number">
+        <input type="text" placeholder="Expiration date (MM / YY)">
+        <input type="text" placeholder="Security code">
+        <input type="text" placeholder="Name on card">
+        <label><input type="checkbox" checked> Use shipping address as billing address</label>
+      </div>
+
+      <button class="pay-btn">Pay now</button>
+    </div>
+
+    <!-- Sağ taraf -->
+    <div class="checkout-right">
+      <h3>Your Cart</h3>
+      <div class="cart-list">
+        <!-- Tek ürün gösterilecek -->
+        <div class="cart-item">
+          <img src="r4.webp" alt="Product">
+          <span>Custom Photo Magnets (9 items)</span>
+          <span>$24.99</span>
+        </div>
+      </div>
+
+      <div class="coupon">
+        <input type="text" placeholder="Discount code or gift card">
+        <button>Apply</button>
+      </div>
+
+      <div class="summary">
+        <div><span>Subtotal · 9 items</span><span>$24.99</span></div>
+        <div><span>Shipping</span><span>Enter shipping address</span></div>
+        <div class="total"><span>Total</span><span>$24.99 USD</span></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

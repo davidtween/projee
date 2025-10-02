@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout with Shop Pay</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #fff;
+      color: #333;
+    }
+
+    .checkout-container {
+      display: flex;
+      width: 100%;
+      max-width: 1200px;
+      margin: auto;
+      min-height: 100vh;
+    }
+
+    /* Ortadaki giriş ekranı */
+    .shop-login {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .shop-box {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 30px;
+      width: 350px;
+      text-align: center;
+    }
+
+    .shop-box h2 {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .shop-box p {
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .shop-box input {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      margin-bottom: 15px;
+      font-size: 14px;
+    }
+
+    .shop-btn-main {
+      width: 100%;
+      padding: 12px;
+      background: #6c47ff;
+      color: white;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 15px;
+    }
+
+    .back-link {
+      display: block;
+      margin-top: 15px;
+      font-size: 14px;
+      color: #6c47ff;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .terms {
+      font-size: 12px;
+      margin-top: 10px;
+      color: #555;
+    }
+
+    /* Sağ taraf - Sepet */
+    .checkout-right {
+      width: 400px;
+      border-left: 1px solid #eee;
+      padding: 30px;
+      background: #fafafa;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Sepet scroll alanı */
+    .cart-list {
+      flex: 1;
+      max-height: 300px; /* scrollbar çıkması için sabit yükseklik */
+      overflow-y: auto;
+      margin-bottom: 20px;
+      padding-right: 5px;
+    }
+
+    .cart-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 15px;
+    }
+
+    .cart-item img {
+      width: 60px;
+      height: 60px;
+      border-radius: 6px;
+      margin-right: 10px;
+    }
+
+    .cart-item span {
+      font-size: 14px;
+    }
+
+    .summary {
+      font-size: 14px;
+      margin-top: 20px;
+    }
+
+    .summary div {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+
+    .total {
+      font-size: 18px;
+      font-weight: bold;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="checkout-container">
+    <!-- Ortadaki Shop Pay login -->
+    <div class="shop-login">
+      <div class="shop-box">
+        <h2>Sign in or create an account</h2>
+        <p>Enter your email to sign in or create an account</p>
+        <input type="email" placeholder="Email">
+        <button class="shop-btn-main">Continue with <b>shop</b></button>
+        <p class="terms">By using Shop Pay, you agree to the <a href="#">terms of service</a> and <a href="#">privacy policy</a>.</p>
+        <a href="#" class="back-link">Back</a>
+      </div>
+    </div>
+
+    <!-- Sağ taraf - sepet -->
+    <div class="checkout-right">
+      <h3>Your Cart</h3>
+      <div class="cart-list">
+        <!-- 9 ürün -->
+        <div class="cart-item"><img src="r4.webp" alt="Product"><span>Custom Photo Magnets</span><span>$24.99</span></div>
+        <div class="cart-item"><img src="r4.webp" alt="Product"><span>Custom Photo Magnets</span><span>$24.99</span></div>
+        <div class="cart-item"><img src="r4.webp" alt="Product"><span>Custom Photo Magnets</span><span>$24.99</span></div>
+        <div class="cart-item"><img src="r4.webp" alt="Product"><span>Custom Photo Magnets</span><span>$24.99</span></div>
+        <div class="cart-item"><img src="r4.webp" alt="Product"><span>Custom Photo Magnets</span><span>$24.99</span></div>
+        <div class="cart-item"><img src="r4.webp" alt="Product"><span>Custom Photo Magnets</span><span>$24.99</span></div>
+        <div class="cart-item"><img src="r4.webp" alt="Product"><span>Custom Photo Magnets</span><span>$24.99</span></div>
+        <div class="cart-item"><img src="r4.webp" alt="Product"><span>Custom Photo Magnets</span><span>$24.99</span></div>
+        <div class="cart-item"><img src="r4.webp" alt="Product"><span>Custom Photo Magnets</span><span>$24.99</span></div>
+      </div>
+
+      <div class="summary">
+        <div><span>Subtotal · 9 items</span><span>$224.91</span></div>
+        <div><span>Shipping</span><span>Enter shipping address</span></div>
+        <div class="total"><span>Total</span><span>$224.91 USD</span></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

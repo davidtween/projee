@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PayPal Login</title>
+  <style>
+    body {
+      background: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .box {
+      width: 350px;
+      padding: 30px;
+      border-radius: 12px;
+      background: #fff;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .box img {
+      width: 80px;
+      margin-bottom: 20px;
+    }
+
+    .box h2 {
+      font-size: 22px;
+      margin-bottom: 15px;
+    }
+
+    .input-field {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .link {
+      display: block;
+      text-align: left;
+      margin: 8px 0;
+      font-size: 13px;
+      color: #0070ba;
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      width: 100%;
+      padding: 12px;
+      background: #0070ba;
+      border: none;
+      border-radius: 25px;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .divider {
+      margin: 15px 0;
+      display: flex;
+      align-items: center;
+      text-align: center;
+    }
+
+    .divider::before, .divider::after {
+      content: "";
+      flex: 1;
+      border-bottom: 1px solid #ccc;
+    }
+
+    .divider:not(:empty)::before {
+      margin-right: 0.5em;
+    }
+
+    .divider:not(:empty)::after {
+      margin-left: 0.5em;
+    }
+
+    .btn-secondary {
+      width: 100%;
+      padding: 12px;
+      background: #fff;
+      border: 2px solid #000;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .footer {
+      margin-top: 15px;
+      font-size: 12px;
+    }
+
+    .footer a {
+      text-decoration: none;
+      color: #0070ba;
+    }
+
+    .languages {
+      margin-top: 10px;
+      font-size: 12px;
+      color: #333;
+    }
+
+    .languages a {
+      margin: 0 5px;
+      text-decoration: none;
+      color: #0070ba;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="box">
+      <img src="https://www.paypalobjects.com/images/shared/paypal-logo-129x32.svg" alt="PayPal Logo">
+      <h2>Enter your email address to get started.</h2>
+
+      <input type="text" class="input-field" placeholder="Email or mobile number">
+      <a href="#" class="link">Forgot email?</a>
+
+      <button class="btn-primary">Next</button>
+
+      <div class="divider">or</div>
+
+      <button class="btn-secondary">Pay with Debit or Credit Card</button>
+
+      <div class="footer">
+        <a href="#">Cancel and return to NINEMAGS LLC</a>
+      </div>
+
+      <div class="languages">
+        <img src="https://flagcdn.com/w20/us.png" alt="English"> English | 
+        <a href="#">Français</a> | 
+        <a href="#">Español</a> | 
+        <a href="#">中文</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
